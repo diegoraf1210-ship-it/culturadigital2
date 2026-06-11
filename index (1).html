@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto de Informática</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#4285F4,#34A853);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#34A853;
+}
+
+section{
+    padding:50px;
+    margin:30px auto;
+    width:90%;
+    max-width:1200px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#4285F4;
+    margin-bottom:20px;
+}
+
+.card{
+    background:#f8f9fa;
+    padding:20px;
+    margin-top:15px;
+    border-left:5px solid #4285F4;
+    border-radius:10px;
+}
+
+button{
+    background:#4285F4;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+button:hover{
+    background:#2d6cdf;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+    color:white;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Proyecto de Herramientas Digitales</h1>
+    <p>Google Workspace, Google Sheets y Desarrollo Web</p>
+</header>
+
+<nav>
+    <a href="#parcial1">Parcial 1</a>
+    <a href="#parcial2">Parcial 2</a>
+    <a href="#parcial3">Parcial 3</a>
+</nav>
+
+<!-- PARCIAL 1 -->
+<section id="parcial1">
+    <h2>Parcial 1: Creación de Carpetas Colaborativas</h2>
+
+    <div class="card">
+        <h3>Google Drive</h3>
+        <p>
+            Google Drive permite almacenar archivos en la nube y compartirlos
+            con otras personas. Para crear una carpeta colaborativa se debe:
+        </p>
+        <ul>
+            <li>Ingresar a Google Drive.</li>
+            <li>Seleccionar "Nueva carpeta".</li>
+            <li>Asignar un nombre.</li>
+            <li>Compartir la carpeta con otros usuarios.</li>
+            <li>Configurar permisos de edición o visualización.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Google Docs</h3>
+        <p>
+            Permite crear documentos colaborativos en tiempo real.
+            Los usuarios pueden editar simultáneamente y dejar comentarios.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Google Sheets</h3>
+        <p>
+            Facilita la creación de hojas de cálculo compartidas para organizar,
+            analizar y representar datos mediante tablas y gráficos.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Google Slides</h3>
+        <p>
+            Herramienta para diseñar presentaciones colaborativas.
+            Varias personas pueden trabajar en las diapositivas al mismo tiempo.
+        </p>
+    </div>
+
+    <button onclick="mostrarMensaje1()">Ver Beneficios</button>
+    <p id="mensaje1"></p>
+</section>
+
+<!-- PARCIAL 2 -->
+<section id="parcial2">
+    <h2>Parcial 2: Medidas de Tendencia Central en Google Sheets</h2>
+
+    <div class="card">
+        <h3>Tema: Mejores Jugadores de Fortnite</h3>
+
+        <p>
+            En Google Sheets se pueden registrar estadísticas de jugadores
+            profesionales de Fortnite como:
+        </p>
+
+        <ul>
+            <li>Bugha</li>
+            <li>Clix</li>
+            <li>Mongraal</li>
+            <li>Peterbot</li>
+            <li>MrSavage</li>
+        </ul>
+
+        <p>
+            Con los datos obtenidos (victorias, puntos o eliminaciones) se pueden
+            calcular las medidas de tendencia central:
+        </p>
+
+        <ul>
+            <li><strong>Media:</strong> =PROMEDIO(rango)</li>
+            <li><strong>Mediana:</strong> =MEDIANA(rango)</li>
+            <li><strong>Moda:</strong> =MODA(rango)</li>
+        </ul>
+
+        <p>
+            Estas medidas permiten identificar el rendimiento promedio y los
+            valores más representativos de los jugadores.
+        </p>
+    </div>
+
+    <button onclick="mostrarMensaje2()">Mostrar Ejemplo</button>
+    <p id="mensaje2"></p>
+</section>
+
+<!-- PARCIAL 3 -->
+<section id="parcial3">
+    <h2>Parcial 3: Creación de una Página Web con Figma y GitHub</h2>
+
+    <div class="card">
+        <h3>Diseño en Figma</h3>
+        <p>
+            Figma es una herramienta de diseño de interfaces que permite crear
+            prototipos y maquetas antes del desarrollo web.
+        </p>
+
+        <ol>
+            <li>Diseñar la estructura de la página.</li>
+            <li>Crear botones, menús e imágenes.</li>
+            <li>Definir colores y tipografías.</li>
+            <li>Realizar prototipos interactivos.</li>
+        </ol>
+    </div>
+
+    <div class="card">
+        <h3>Desarrollo Web</h3>
+        <p>
+            Una vez diseñado el proyecto en Figma, se desarrolla utilizando:
+        </p>
+
+        <ul>
+            <li>HTML para la estructura.</li>
+            <li>CSS para el diseño visual.</li>
+            <li>JavaScript para la interactividad.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Publicación en GitHub</h3>
+        <p>
+            GitHub permite almacenar el código y publicar sitios web mediante
+            GitHub Pages.
+        </p>
+
+        <ol>
+            <li>Crear un repositorio.</li>
+            <li>Subir archivos HTML, CSS y JS.</li>
+            <li>Activar GitHub Pages.</li>
+            <li>Compartir el enlace del sitio web.</li>
+        </ol>
+    </div>
+
+    <button onclick="mostrarMensaje3()">Ver Resultado</button>
+    <p id="mensaje3"></p>
+</section>
+
+<footer>
+    <p>Proyecto Académico - Herramientas Digitales y Desarrollo Web</p>
+</footer>
+
+<script>
+function mostrarMensaje1(){
+    document.getElementById("mensaje1").innerHTML =
+    "Las carpetas colaborativas facilitan el trabajo en equipo, el almacenamiento seguro y la edición en tiempo real.";
+}
+
+function mostrarMensaje2(){
+    document.getElementById("mensaje2").innerHTML =
+    "Ejemplo: Si los puntos son 100, 120, 130, 150 y 200, la media es 140, la mediana es 130 y la moda depende de los valores repetidos.";
+}
+
+function mostrarMensaje3(){
+    document.getElementById("mensaje3").innerHTML =
+    "El proyecto se diseña en Figma, se desarrolla con HTML, CSS y JavaScript, y se publica mediante GitHub Pages.";
+}
+</script>
+
+</body>
+</html>
